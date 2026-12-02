@@ -1,0 +1,12 @@
+.header{
+    height: 100px;
+    background-color: red;
+}
+.middle{
+    height: 400px;
+    background-color: yellow;
+}
+.footer{
+    height: 100px;
+    background-color: blue;
+}

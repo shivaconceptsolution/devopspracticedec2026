@@ -1,0 +1,32 @@
+#one{
+    background-color: cyan;
+    height: 200px;
+    width:300px;
+    margin-left: 20px;
+    float:left;
+}
+
+.second{
+    background-color: blue;
+    height: 100px;
+    margin-left: 20px;
+    width:300px;
+    float:left;
+}
+
+.third{
+    background-color: red;
+    height: 100px;
+    margin-left: 20px;
+    width:300px;
+    float:left;
+}
+
+
+.four{
+    background-color: violet;
+    height: 100px;
+    margin-left: 20px;
+    width:300px;
+    float:left;
+}

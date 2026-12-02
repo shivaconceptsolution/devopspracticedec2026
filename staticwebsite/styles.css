@@ -1,0 +1,29 @@
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+header nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+section {
+    padding: 100px 20px;
+    margin-top: 60px; /* Space for fixed header */
+    height: 1500px; /* Just for scrolling purposes */
+    background-color: #f4f4f4;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
